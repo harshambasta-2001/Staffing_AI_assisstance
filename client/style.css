@@ -393,11 +393,33 @@ h1 {
 }
 .assistant-answer {
   grid-column: 1 / -1;
+  padding: 14px 16px;
+  border: 1px solid #b7d0be;
+  border-left: 4px solid var(--green);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 18px -18px rgb(14 58 52 / 0.8);
+  color: #12302b;
   font-size: 14px;
   line-height: 1.45;
 }
 .assistant-answer p {
   margin: 0;
+}
+.assistant-answer-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 7px !important;
+  color: var(--green);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.assistant-answer-label span {
+  font-size: 13px;
+  line-height: 1;
 }
 .assistant-detail {
   margin-top: 4px !important;

@@ -115,6 +115,9 @@ export function ManagerAssistant({
         </button>
       </form>
       <div className="assistant-answer" aria-live="polite">
+        <p className="assistant-answer-label">
+          <span aria-hidden="true">✦</span> AI response
+        </p>
         {conversation.kind === 'message' && (
           <p className={conversation.error ? 'assistant-error' : undefined}>{conversation.text}</p>
         )}
