@@ -1,0 +1,21 @@
+# fly.toml app configuration file generated for oloodi-challenge-002-buoyant-headland-9859 on 2026-11-27T11:38:23+05:30
+#
+# See https://docs.fly.io/reference/configuration for information about how to use this file.
+#
+
+app = 'oloodi-challenge-002-buoyant-headland-9859'
+primary_region = 'ams'
+
+[build]
+  dockerfile = 'Dockerfile'
+
+[http_service]
+  internal_port = 3000
+  force_https = true
+  auto_stop_machines = 'stop'
+  auto_start_machines = true
+  min_machines_running = 0
+
+[[vm]]
+  memory = '256mb'
+  cpus = 1
